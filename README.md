@@ -246,7 +246,7 @@ This project was developed as part of the Infrix Training Program Week 3 to help
 
 ## Author
 
-**Abdul Hadi**
+Muhammad Anas
 
 Training Program – Week 3
 
